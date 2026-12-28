@@ -1,0 +1,11 @@
+.venv/
+.numba_cache/
+__pycache__/
+*.pyc
+*.so
+*.dylib
+.DS_Store
+tmp/
+AnchorMap-audit.zip
+results/first.*
+upstream/anchormap/_native/_build/

@@ -1,0 +1,41 @@
+jacobgil/anchormap 3739f4a4a420c603f40defa75b276526e3e6fa11 60 verified source files
+openevidence/meridian 351828a6323eea71abae4c9e5ed9e758387301be 19 verified source files
+digits passed
+wine passed
+breast passed
+iris passed
+plane passed
+roll passed
+scurve passed
+noisy_plane passed
+blobs passed
+noise passed
+Swiss roll sweep overlaps agree
+anchor 10 cases, mean recall10 / rho / stress [0.59561821 0.82611743 0.2909992 ]
+anchor 4 cases, mean recall10 / rho / stress [0.61298052 0.82767947 0.28934912]
+anchor 8 cases, mean recall10 / rho / stress [0.61707526 0.86962674 0.27072188]
+meridian 10 cases, mean recall10 / rho / stress [0.60089337 0.79036791 0.28437111]
+meridian 4 cases, mean recall10 / rho / stress [0.61293343 0.82825448 0.25832098]
+meridian 8 cases, mean recall10 / rho / stress [0.61918421 0.86839027 0.24660973]
+tsne 10 cases, mean recall10 / rho / stress [0.59711295 0.68022729 0.3350102 ]
+tsne 4 cases, mean recall10 / rho / stress [0.62360737 0.7223947  0.37521922]
+tsne 8 cases, mean recall10 / rho / stress [0.61306619 0.77661946 0.31017479]
+pca 10 cases, mean recall10 / rho / stress [0.35233657 0.80905226 0.24319247]
+pca 4 cases, mean recall10 / rho / stress [0.36604143 0.82622885 0.2347392 ]
+pca 8 cases, mean recall10 / rho / stress [0.37879571 0.87475828 0.22003981]
+global 10 cases, mean recall10 / rho / stress [0.58953139 0.83724144 0.28967493]
+global 4 cases, mean recall10 / rho / stress [0.60791847 0.83971472 0.28375335]
+global 8 cases, mean recall10 / rho / stress [0.61295174 0.87739441 0.26855574]
+off 10 cases, mean recall10 / rho / stress [0.6039399  0.6953919  0.31148183]
+off 4 cases, mean recall10 / rho / stress [0.61816475 0.72830945 0.34888915]
+off 8 cases, mean recall10 / rho / stress [0.61856488 0.77616331 0.29085205]
+500 ambient / intrinsic / recall10 [0.83704604 0.37915047 0.83492   ] intrinsic range 0.3336060589965744 0.4015531344239414
+1000 ambient / intrinsic / recall10 [0.82884207 0.39381105 0.8345    ] intrinsic range 0.36514841362162265 0.41758667703082497
+2000 ambient / intrinsic / recall10 [0.831284   0.41886274 0.84753   ] intrinsic range 0.39658362853163154 0.4312109238940654
+2500 ambient / intrinsic / recall10 [0.55613469 0.771055   0.87268   ] intrinsic range 0.42665167704046925 0.9994498914018533
+3000 ambient / intrinsic / recall10 [0.36720157 0.99930402 0.89094   ] intrinsic range 0.9990507726560921 0.9995562927089412
+3500 ambient / intrinsic / recall10 [0.3633488  0.99933218 0.89056571] intrinsic range 0.9991787778741864 0.9994067971250172
+4000 ambient / intrinsic / recall10 [0.36723666 0.99937285 0.893575  ] intrinsic range 0.9989428213857371 0.9995027450922565
+5000 ambient / intrinsic / recall10 [0.37036399 0.99934512 0.89322   ] intrinsic range 0.999237223032656 0.9994268793247517
+10000 ambient / intrinsic / recall10 [0.36643017 0.9993215  0.887878  ] intrinsic range 0.9992149818555722 0.9993806167566128
+20000 ambient / intrinsic / recall10 [0.36934806 0.9990684  0.884662  ] intrinsic range 0.9989012042544164 0.9992433005232678

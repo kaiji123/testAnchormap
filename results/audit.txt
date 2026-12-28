@@ -1,0 +1,142 @@
+2519 rows, missing {('d2_img_pathmnist', 'umato')}
+CSV 179, all/local/global
+anchormap [3.2905 3.5265 2.9757]
+ncvisplus [4.6134 5.3408 3.6435]
+dreams [5.307  4.3673 6.5598]
+tsne [6.0661 3.3017 9.752 ]
+torchdr_umap [6.7564 5.7346 8.1188]
+cuml_umap [7.6057 7.0747 8.3136]
+trimap [7.8986 8.8122 6.6805]
+umap [8.2367 7.2647 9.5329]
+cuml_tsne [ 8.6076  6.8394 10.9653]
+umato [ 8.9577 11.2318  5.9254]
+localmap [ 9.0732  7.9455 10.5768]
+pacmap [9.2251 9.4211 8.9638]
+pca [ 9.5424 12.8352  5.1521]
+phate [ 9.8196 11.3045  7.8398]
+Omitted for site nx_stl10 9.992007221626409e-16 second-best max error 0.001145056179775783
+Valid counts [178 178 178 178 178 178 134]
+Known shared ranks, 14 on 178 [3.29537505 3.53089888 2.98134328]
+Implied MERIDIAN wins vs AnchorMap [ 87.   71.   68.  100.   92.5  55.   62. ]
+Aggregate rank math checks out for all 15 methods
+established (71) overall ranks A/M [3.78543991 4.0366563 ] A-M mean differences [ 0.002458  0.004559  0.000754 -0.001154  0.007937  0.01366  -0.007623]
+further (109) overall ranks A/M [3.71178449 3.88783357] A-M mean differences [-0.000692  0.000456  0.000717 -0.001812  0.004158  0.007441  0.020528]
+all (180) overall ranks A/M [3.74148918 3.94698258] A-M mean differences [ 0.000565  0.002093  0.000732 -0.00155   0.005665  0.009921  0.008974]
+LCMC / recall correlation of ranks within datasets 0.9826259839052863
+A/M ranks and winner by subset
+all [3.7415 3.947 ] AnchorMap 3.741489183296998
+global [3.4118 3.7181] AnchorMap 3.411789367767902
+local [3.9888 4.1187] tsne 3.797752808988764
+trust+continuity [5.8062 5.8722] tsne 4.952247191011236
+LCMC+rho [2.3708 2.3343] meridian 2.334269662921348
+global w/o graph [3.6865 3.7175] AnchorMap 3.6865042763709543
+no LCMC [4.0275 4.2593] AnchorMap 4.0275238973670975
+no recall [3.9788 4.1619] AnchorMap 3.9788347587903186
+neither overlap [4.3695 4.5797] AnchorMap 4.369545530773101
+without DEMaP [3.888 3.985] AnchorMap 3.8880107887528648
+no labels [3.589  3.7982] AnchorMap 3.588951310861423
+leave-one-out winners ['AnchorMap', 'AnchorMap', 'AnchorMap', 'AnchorMap', 'AnchorMap', 'AnchorMap', 'AnchorMap']
+ARI position mean,rank 11 10
+ARI [('AnchorMap', 0.2949), ('cuml_tsne', 0.2675), ('cuml_umap', 0.3539), ('dreams', 0.3099), ('localmap', 0.3483), ('meridian', 0.2877), ('ncvisplus', 0.2997), ('pacmap', 0.36), ('pca', 0.2093), ('phate', 0.2948), ('torchdr_umap', 0.3599), ('trimap', 0.3477), ('tsne', 0.3326), ('umap', 0.3394), ('umato', 0.2959)]
+two-sided sign test, most conservative over compatible ties, nominal only
+LCMC 0.8221669881349837 1
+kNN10 0.00852134888326202 0.05964944218283415
+trust 0.0020323534879967734 0.014226474415977413
+cont 0.11523195131755463 0.8066236592228825
+Spear 0.6521216446590037 1
+DEMaP 3.7358376827360175e-07 2.615086377915212e-06
+centr 0.43699054908597235 1
+axes lcmc_raw +rho: dominated 2 A best both 47 counts by rival {'cuml_tsne': 0, 'cuml_umap': 0, 'dreams': 2, 'localmap': 0, 'ncvisplus': 0, 'pacmap': 0, 'pca': 0, 'phate': 0, 'torchdr_umap': 0, 'trimap': 0, 'tsne': 0, 'umap': 0, 'umato': 0}
+examples [('d2_syn_mobius', 'dreams', array([0.59287, 0.98667]), array([0.60171, 0.98738])), ('d2_syn_klein', 'dreams', array([0.68383, 0.98649]), array([0.69689, 0.98719]))]
+axes knn10 +rho: dominated 5 A best both 40 counts by rival {'cuml_tsne': 0, 'cuml_umap': 0, 'dreams': 3, 'localmap': 0, 'ncvisplus': 2, 'pacmap': 0, 'pca': 0, 'phate': 0, 'torchdr_umap': 0, 'trimap': 0, 'tsne': 0, 'umap': 0, 'umato': 0}
+metric, n, wins, ties, losses, mean delta, median delta, paired 95% bootstrap interval for mean
+cuml_tsne rank gap (lower better) -5.28125823530821 [-5.68651927 -4.88858408]
+cuml_umap rank gap (lower better) -4.317044392803239 [-4.60013289 -4.03347847]
+dreams rank gap (lower better) -2.016614359981793 [-2.27486445 -1.76993618]
+localmap rank gap (lower better) -5.768626769842601 [-6.01187878 -5.52026893]
+ncvisplus rank gap (lower better) -1.3106418150020365 [-1.47061806 -1.14932006]
+ncvisplus lcmc_raw [1.7800e+02 1.7200e+02 0.0000e+00 6.0000e+00 6.9110e-02 6.5800e-02
+ 6.3031e-02 7.5308e-02]
+ncvisplus knn10 [1.7800e+02 1.6800e+02 0.0000e+00 1.0000e+01 4.4254e-02 3.8190e-02
+ 3.9098e-02 4.9602e-02]
+ncvisplus trust [ 1.780e+02  1.130e+02  0.000e+00  6.500e+01 -2.750e-04  4.300e-04
+ -1.755e-03  1.165e-03]
+ncvisplus cont [ 1.780e+02  1.120e+02  0.000e+00  6.600e+01  1.026e-03  7.350e-04
+ -2.240e-04  2.198e-03]
+ncvisplus spearman [ 1.7800e+02  8.0000e+01  0.0000e+00  9.8000e+01  3.5242e-02 -2.9850e-03
+  1.8267e-02  5.3928e-02]
+ncvisplus demap [1.7800e+02 1.3200e+02 1.0000e+00 4.5000e+01 3.7584e-02 2.0670e-02
+ 2.6146e-02 5.1666e-02]
+ncvisplus centroid_spearman [ 1.3400e+02  6.5000e+01  7.0000e+00  6.2000e+01  7.1900e-03  0.0000e+00
+ -7.6280e-03  2.1104e-02]
+pacmap rank gap (lower better) -5.922839654057162 [-6.17511472 -5.66464348]
+pca rank gap (lower better) -6.262302053137205 [-6.57744082 -5.93781935]
+pca lcmc_raw [178.       177.         0.         1.         0.350105   0.371645
+   0.330256   0.370161]
+pca knn10 [178.       176.         0.         2.         0.326127   0.332285
+   0.306257   0.346299]
+pca trust [1.78000e+02 1.77000e+02 0.00000e+00 1.00000e+00 1.43230e-01 1.40515e-01
+ 1.31379e-01 1.55142e-01]
+pca cont [1.7800e+02 1.3900e+02 0.0000e+00 3.9000e+01 2.3114e-02 1.7245e-02
+ 1.8799e-02 2.7523e-02]
+pca spearman [1.78000e+02 1.25000e+02 0.00000e+00 5.30000e+01 8.52610e-02 4.08300e-02
+ 6.50820e-02 1.06267e-01]
+pca demap [1.78000e+02 1.55000e+02 0.00000e+00 2.30000e+01 1.13454e-01 9.51850e-02
+ 9.67260e-02 1.31269e-01]
+pca centroid_spearman [ 1.3400e+02  6.2000e+01  3.0000e+00  6.9000e+01  2.9171e-02 -1.5200e-03
+  3.1590e-03  5.6004e-02]
+phate rank gap (lower better) -6.528934381064182 [-6.81584481 -6.24242247]
+torchdr_umap rank gap (lower better) -3.4604944778515128 [-3.71807072 -3.20542676]
+trimap rank gap (lower better) -4.611443185357322 [-4.87742552 -4.34565496]
+tsne rank gap (lower better) -2.76936944491028 [-3.03130912 -2.51071149]
+tsne lcmc_raw [1.7800e+02 1.2600e+02 0.0000e+00 5.2000e+01 2.0367e-02 7.2400e-03
+ 1.5122e-02 2.6004e-02]
+tsne knn10 [1.7800e+02 9.9000e+01 0.0000e+00 7.9000e+01 1.1126e-02 1.6450e-03
+ 6.4950e-03 1.6221e-02]
+tsne trust [ 1.780e+02  5.900e+01  3.000e+00  1.160e+02 -2.684e-03 -5.000e-04
+ -4.714e-03 -6.960e-04]
+tsne cont [ 1.780e+02  7.700e+01  1.000e+00  1.000e+02  2.989e-03 -5.250e-04
+  6.410e-04  5.781e-03]
+tsne spearman [178.      177.        0.        1.        0.27357   0.25366   0.25175
+   0.2959 ]
+tsne demap [1.78000e+02 1.65000e+02 0.00000e+00 1.30000e+01 1.60946e-01 1.47745e-01
+ 1.41704e-01 1.80620e-01]
+tsne centroid_spearman [1.34000e+02 1.18000e+02 3.00000e+00 1.30000e+01 1.58287e-01 1.33005e-01
+ 1.26294e-01 1.90814e-01]
+umap rank gap (lower better) -4.953930188543637 [-5.21857568 -4.68576544]
+umap lcmc_raw [1.78000e+02 1.78000e+02 0.00000e+00 0.00000e+00 1.68686e-01 1.70835e-01
+ 1.59685e-01 1.77483e-01]
+umap knn10 [1.78000e+02 1.78000e+02 0.00000e+00 0.00000e+00 1.32981e-01 1.33780e-01
+ 1.26009e-01 1.39874e-01]
+umap trust [1.7800e+02 1.7600e+02 0.0000e+00 2.0000e+00 3.0572e-02 1.8765e-02
+ 2.5936e-02 3.5460e-02]
+umap cont [ 1.780e+02  3.200e+01  0.000e+00  1.460e+02 -5.410e-03 -4.295e-03
+ -7.426e-03 -3.082e-03]
+umap spearman [178.       174.         0.         4.         0.298126   0.266835
+   0.269653   0.327161]
+umap demap [1.78000e+02 1.55000e+02 0.00000e+00 2.30000e+01 1.28427e-01 1.16155e-01
+ 1.05093e-01 1.51533e-01]
+umap centroid_spearman [1.34000e+02 1.18000e+02 2.00000e+00 1.40000e+01 2.12651e-01 1.31320e-01
+ 1.66763e-01 2.61627e-01]
+umato rank gap (lower better) -5.661250329412328 [-5.94013208 -5.3804489 ]
+Drop nx_mfactors [[3.29601546 3.52542373 2.99013777]
+ [4.60959602 5.33615819 3.64084647]]
+old 71 AM, top two 3.352 [('anchormap', 3.352), ('ncvisplus', 4.649)]
+new 107 AM, top two 3.257 [('anchormap', 3.257), ('ncvisplus', 4.576)]
+nx 35 AM, top two 3.223 [('anchormap', 3.223), ('ncvisplus', 4.444)]
+d2_sc 15 AM, top two 3.029 [('anchormap', 3.029), ('ncvisplus', 4.648)]
+d2_syn 10 AM, top two 3.807 [('anchormap', 3.807), ('dreams', 4.714)]
+d2_tab 9 AM, top two 3.457 [('anchormap', 3.457), ('ncvisplus', 4.565)]
+d2_ts 12 AM, top two 3.574 [('anchormap', 3.574), ('ncvisplus', 4.935)]
+d2_img 11 AM, top two 3.273 [('anchormap', 3.273), ('ncvisplus', 4.708)]
+d2_emb 15 AM, top two 2.886 [('anchormap', 2.886), ('ncvisplus', 4.01)]
+time anchormap 10 0.2695 best of 2 10 site differences 0
+time anchormapcpu 10 2.3275 best of 2 10 site differences 0
+time cuml_tsne 10 0.61 best of 2 10 site differences 0
+time cuml_umap 10 0.3355 best of 2 10 site differences 0
+time localmap 10 10.9825 best of 2 7 site differences 0
+time ncvisplus 10 1.9020000000000001 best of 2 10 site differences 0
+time pacmap 10 5.5440000000000005 best of 2 7 site differences 0
+time torchdr_umap 10 2.3395 best of 2 8 site differences 0
+time tsne 10 37.7535 best of 2 2 site differences 0
+time umap 10 12.46 best of 2 3 site differences 0
